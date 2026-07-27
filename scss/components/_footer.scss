@@ -1,0 +1,35 @@
+@use "../abstracts" as *;
+
+.footer {
+  background-color: $color-primary;
+  height: 151px;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+  }
+
+  &__title {
+    font-family: $font-primary;
+    font-size: 21px;
+    font-weight: 500;
+    color: $color-white;
+    margin: 0 0 20px 0;
+  }
+
+  &__copy {
+    font-family: $font-primary;
+    font-size: 13px;
+    font-weight: 400;
+    color: $color-white;
+    margin: 0;
+  }
+
+  @include respond-to("mobile") {
+    &__container {
+      text-align: center;
+    }
+  }
+}

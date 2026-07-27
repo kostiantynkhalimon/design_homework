@@ -1,0 +1,62 @@
+@use "../abstracts" as *;
+
+.projects {
+  background-color: $color-primary;
+  height: 250px;
+
+  &__container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    align-items: center;
+    height: 100%;
+    gap: 20px;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: $color-white;
+    width: 141px;
+    height: 50px;
+  }
+
+  &__icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  &__info {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  &__number {
+    font-family: $font-primary;
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 1;
+    margin: 0;
+  }
+
+  &__label {
+    font-family: $font-primary;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1;
+    margin: 0;
+  }
+
+  @include respond-to("mobile") {
+    height: auto;
+    padding: 40px 0;
+
+    &__container {
+      grid-template-columns: repeat(2, 1fr);
+      justify-content: center;
+      gap: 30px 20px;
+    }
+  }
+}

@@ -1,0 +1,35 @@
+@use "../abstracts" as *;
+
+.about {
+  padding: 112px 0;
+
+  &__container {
+    @include flex-center(column, center, center);
+    text-align: center;
+  }
+
+  &__title {
+    font-family: $font-primary;
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 50px;
+  }
+
+  &__text {
+    max-width: 540px;
+    font-family: $font-primary;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.64;
+    color: $color-text-muted;
+    margin: 0;
+  }
+
+  @include respond-to("mobile") {
+    padding: 60px 0;
+
+    &__title {
+      margin-bottom: 30px;
+    }
+  }
+}
